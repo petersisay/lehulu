@@ -260,13 +260,13 @@ npm --prefix frontend test
 # Run Production Builds
 npm run build
 ```
-
+<!--
 ### Verified Test Results
 - **Backend Test Suite**: 4 passed, 4 total (71/71 tests passed, 100%)
 - **Frontend Test Suite**: 1 passed, 1 total (12/12 tests passed, 100%)
 - **Total Passing Tests**: **83 / 83 tests passing (100%)**
 - **Frontend Production Build**: Transformed 1,751 modules in 4.59s with zero errors.
-
+-->
 ---
 
 ## 8. Documentation Index
