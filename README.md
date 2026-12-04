@@ -189,7 +189,7 @@ lehulu/
 git clone https://github.com/petersisay/lehulu.git
 cd lehulu
 ```
-
+<!--
 ### 2. Configure Environment Variables
 
 **Backend (`backend/.env`)**:
@@ -210,7 +210,7 @@ VITE_API_URL=http://localhost:5000/api/v1
 VITE_SOCKET_URL=http://localhost:5000
 VITE_GOOGLE_CLIENT_ID=your-google-oauth-client-id.apps.googleusercontent.com
 ```
-
+-->
 ### 3. Install Dependencies & Seed Database
 ```bash
 # In backend directory
